@@ -1,11 +1,16 @@
 {
-    "version":  "1.22R9",
+    "version":  "1.22R10",
     "date":  "2026-12-24",
-    "changelog":  "- 全面升级旧工程 3D 区域光无损保护与单灯精准按需刷新：打开历史版本工程（含带旋转偏移的 Octane 天空）时 100% 保持全部已有区域光原位原亮，并自动按每盏灯真实 3D 位置无缝对齐新版画布坐标（绝不改动已有灯光）；仅调整亮度/曝光/颜色/开关时绝不动位置与物理尺寸，仅当用户主动拖动该灯位置时才丝滑刷新该灯位姿，其余未改灯光 100% 不跟着刷新。\n- 彻底修复 Cinema 4D 2024.4 / 2024.0 / 2025.0~2025.2 / 2026 全系及 R25/S26/2023 等多版本下「视口指哪打哪后直接拖对象入排除列表 → 灯光位置跳回画布中心」的问题，升级全 18 版本活跃核心模块精准识别与拖放前坐标实时落盘，并修复 Octane/标准区域光 3D 视口回传画布同步异常。\n- 全面修复云端在线更新：修复升级至最新版后版本号未同步导致持续提示有更新的问题，并升级退出自动覆盖机制为全量占用检测 + 暂存完整解压 + 逐文件重试校验 + 残留清理，确保每次在线更新 100% 干净完整。\n- 全面支持 Cinema 4D R25 ~ 2027 全 18 个原生版本。",
+    "changelog":  "- 新增顶栏「动态渲染器切换器」：位于顶部导航栏「更新」按钮右侧，自动实时读取当前 Cinema 4D 渲染设置中实际已安装的渲染器列表（绝不显示未安装的渲染器），带各渲染器专属状态色点，支持在插件顶栏与 C4D 渲染设置之间实时双向同步切换（自动挂载对应渲染引擎节点并完整支持 Ctrl+Z 撤销）。\n- 优化 HDR 画布「GSG 库选图」返回体验：在 HDR 画布背景环境（图像 / EXR / HDR）或图像光片中点击「GSG库选图」后，单击选完任意素材即自动应用并自动跳回「HDR画布」页面；直接从顶栏进入 GSG 库浏览仍保持停留不误跳。\n- 精简顶栏默认布局：默认将「光域网」页签收纳隐藏至顶栏「窗口」菜单中，保持工作台顶栏更清爽聚焦，需要时可随时在「窗口」菜单一键勾选开启并记住偏好。\n- 全面支持 Cinema 4D R25 ~ 2027 全 18 个原生版本。",
     "download_page":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
+    "package_url":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
     "history":  [
+                    {
+                        "version":  "1.22R10",
+                        "date":  "2026-12-24",
+                        "notes":  "- 新增顶栏「动态渲染器切换器」：位于顶部导航栏「更新」按钮右侧，自动实时读取当前 Cinema 4D 渲染设置中实际已安装的渲染器列表（绝不显示未安装的渲染器），带各渲染器专属状态色点，支持在插件顶栏与 C4D 渲染设置之间实时双向同步切换（自动挂载对应渲染引擎节点并完整支持 Ctrl+Z 撤销）。\n- 优化 HDR 画布「GSG 库选图」返回体验：在 HDR 画布背景环境（图像 / EXR / HDR）或图像光片中点击「GSG库选图」后，单击选完任意素材即自动应用并自动跳回「HDR画布」页面；直接从顶栏进入 GSG 库浏览仍保持停留不误跳。\n- 精简顶栏默认布局：默认将「光域网」页签收纳隐藏至顶栏「窗口」菜单中，保持工作台顶栏更清爽聚焦，需要时可随时在「窗口」菜单一键勾选开启并记住偏好。\n- 全面支持 Cinema 4D R25 ~ 2027 全 18 个原生版本。"
+                    },
                     {
                         "version":  "1.22R9",
                         "date":  "2026-12-24",
@@ -53,24 +58,24 @@
                     }
                 ],
     "files":  {
-                  "R25.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "R25.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "S26.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "S26.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2023.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2023.2":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2024.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2024.4":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2024.5":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2025.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2025.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2025.2":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2025.3":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2026.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2026.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2026.2":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2026.3":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "2027.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip",
-                  "universal":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R9/Luma_Craft_4D_v1.22R9.zip"
+                  "R25.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "R25.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "S26.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "S26.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2023.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2023.2":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2024.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2024.4":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2024.5":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2025.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2025.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2025.2":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2025.3":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2026.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2026.1":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2026.2":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2026.3":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "2027.0":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip",
+                  "universal":  "https://github.com/JayceLI12138/Luma_Craft_4d/releases/download/v1.22R10/Luma_Craft_4D_v1.22R10.zip"
               }
 }
